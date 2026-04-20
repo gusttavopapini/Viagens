@@ -1,0 +1,178 @@
+/* Reset e Estilos Gerais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F9FAFB;
+  color: #1F2937;
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #8257E5, #996DFF);
+  color: white;
+  padding: 3rem 1rem;
+  text-align: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Container Principal */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Seção de Introdução */
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  padding: 5rem 0;
+}
+
+@media (min-width: 768px) {
+  .intro {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  
+  .intro-content {
+    flex: 1;
+    max-width: 500px;
+  }
+  
+  .main-image {
+    flex: 1;
+  }
+}
+
+.intro-content h2 {
+  font-size: 2.25rem;
+  color: #8257E5;
+  margin-bottom: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.intro-content p {
+  font-size: 1.125rem;
+  color: #4B5563;
+  line-height: 1.7;
+}
+
+.main-image img {
+  border-radius: 16px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.main-image img:hover {
+  transform: scale(1.02);
+}
+
+.main-image figcaption {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  color: #6B7280;
+  font-style: italic;
+}
+
+/* Seção de Destaques */
+.highlights {
+  padding: 4rem 0 6rem;
+  text-align: center;
+}
+
+.highlights h2 {
+  font-size: 2.25rem;
+  color: #8257E5;
+  margin-bottom: 1rem;
+  font-weight: 800;
+}
+
+.highlights-desc {
+  max-width: 600px;
+  margin: 0 auto 3rem;
+  color: #4B5563;
+  font-size: 1.125rem;
+}
+
+/* Cards */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+}
+
+.card {
+  background-color: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 2rem;
+  text-align: left;
+  flex-grow: 1;
+}
+
+.card-content h3 {
+  font-size: 1.25rem;
+  color: #111827;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.card-content p {
+  color: #4B5563;
+  line-height: 1.6;
+}
+
+/* Rodapé */
+footer {
+  background-color: #111827;
+  color: #D1D5DB;
+  text-align: center;
+  padding: 2.5rem 1rem;
+}
+
+footer p {
+  font-size: 0.95rem;
+}
